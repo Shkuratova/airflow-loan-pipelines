@@ -1,0 +1,9 @@
+.idea
+.venv
+**__pycache__
+plugins
+logs
+config
+models 
+data 
+query

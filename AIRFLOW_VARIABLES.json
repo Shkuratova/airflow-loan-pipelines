@@ -1,0 +1,16 @@
+{
+    "DB_URL": "postgresql+psycopg2://admin:admin@loan_db:5433/loan_db",
+    "FIT_CONDIG": {
+        "max_depth": 6,
+        "n_estimators": 200,
+        "random_state": 1563168,
+        "n_trials": 5,
+        "cat_cols": [
+            "person_gender",
+            "person_education",
+            "person_home_ownership",
+            "previous_loan_default",
+            "loan_intent"
+        ]
+    }
+}
